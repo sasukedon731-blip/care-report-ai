@@ -5,7 +5,9 @@ export default function TokushoPage() {
     <LegalPage title="特定商取引法に基づく表記">
       <dl className="grid gap-5 md:grid-cols-[180px_1fr]">
         <dt className="font-black text-slate-950">販売事業者</dt><dd>株式会社アウトインプラス</dd>
-        <dt className="font-black text-slate-950">運営責任者</dt><dd>高野 倫之</dd>
+        <dt className="font-black text-slate-950">代表取締役</dt><dd>森みな子</dd>
+        <dt className="font-black text-slate-950">販売責任者</dt><dd>森みな子</dd>
+        <dt className="font-black text-slate-950">運営責任者</dt><dd>森みな子</dd>
         <dt className="font-black text-slate-950">所在地</dt><dd>東京都渋谷区道玄坂1丁目10-8 渋谷道玄坂東急ビル2F-C</dd>
         <dt className="font-black text-slate-950">電話番号</dt><dd>03-6820-3675<br />受付時間：平日10:00〜17:00（土日祝日・年末年始を除く）</dd>
         <dt className="font-black text-slate-950">お問い合わせ</dt><dd>support@outin-plus.com</dd>
